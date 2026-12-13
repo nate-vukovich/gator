@@ -1,2 +1,16 @@
 allowBuilds:
   esbuild: true
+minimumReleaseAgeExclude:
+  - eslint-config-prettier@10.2.0
+  - tsx@4.23.16
+permissions:
+  drizzle-kit:
+    skills: true
+skills:
+  dirs:
+    - .agent/skills
+    - .agents/skills
+    - .claude/skills
+    - .cursor/skills
+    - .gemini/skills
+    - .github/skills
